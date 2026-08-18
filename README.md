@@ -108,7 +108,7 @@ The output will be generated in the `/dist` directory.
 
 ## Deployment
 
-- **Live URL**: [https://trace-product-intelligence-without.vercel.app/](https://trace-product-intelligence-without.vercel.app/)
+- **Live URL**: [https://traceintell.vercel.app/](https://traceintell.vercel.app/)
 - **Platform**: Vercel
 
 ```bash
