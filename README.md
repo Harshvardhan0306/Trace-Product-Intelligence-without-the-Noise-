@@ -108,10 +108,12 @@ The output will be generated in the `/dist` directory.
 
 ## Deployment
 
-The production build in `/dist` can be deployed instantly to Vercel, Netlify, or GitHub Pages:
+- **Live URL**: [https://trace-product-intelligence-without.vercel.app/](https://trace-product-intelligence-without.vercel.app/)
+- **Platform**: Vercel
 
 ```bash
-# Vercel Deployment
+# Production Build & Deploy
+npm run build
 npx vercel
 ```
 
